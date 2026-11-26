@@ -1,4 +1,8 @@
-/* index */
+*{
+	box-sizing: border-box;
+}
+
+/* index start */
 
 body{
 	background-color: black;
@@ -39,28 +43,37 @@ header.index{
     z-index: 2;
     box-sizing:border-box;
 
+
 }
 
-nav.nav_1.index{
+nav.nav_L.index{
 	grid-area: n1;
 	background-color: #EFD3D5;
 	box-sizing:border-box;
+
 }
 
 nav.nav_main.index{
 	grid-area: nv;
-	background-color: #D32B37;
+	background-color: rgba(211, 43, 55, 1);
 	border-bottom: 0.6rem solid #5E1318;
 	box-shadow: 0rem 0.5rem 1rem 0.4rem #360B0E;
 	position: relative;
     z-index: 1;
     box-sizing:border-box;
-    display: flex;
-    justify-content: space-around;
-    align-items: center;
   	font-family: "Titan One", sans-serif;
  	font-weight: 400;
   	font-style: normal;
+  	display: grid;
+  	grid-template-columns: repeat(3, 1fr);
+  	grid-template-areas: 
+  	'nv1 nv2 nv3';
+  	display: flex;
+    justify-content: space-around;
+    align-items: center;
+
+
+
 }
 
 nav a{
@@ -71,12 +84,58 @@ nav a{
 
 }
 
-nav div.navbox{
-	background-color: #5E1318;
+nav a:hover{
+	color: #EFD3D5;
+	font-size: 2.3rem;
+
 
 }
 
-nav.nav_2.index{
+nav div.nav1{
+	background-color: #5E1318;
+	position: relative;
+    z-index: 2;
+    height: 3rem;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    width: 10rem;
+    border-top-left-radius: 1rem;
+    border-bottom-left-radius: 1rem;
+
+
+}
+
+
+nav div.nav2{
+	background-color: #5E1318;
+	position: relative;
+    z-index: 2;
+    height: 3rem;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    width: 10rem;
+
+
+}
+
+nav div.nav3{
+	background-color: #5E1318;
+	position: relative;
+    z-index: 2;
+    height: 3rem;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    width: 10rem;
+    border-top-right-radius: 1rem;
+    border-bottom-right-radius: 1rem;
+
+
+}
+
+nav.nav_R.index{
 	grid-area: n2;
 	background-color: #EFD3D5;
 	box-sizing:border-box;
@@ -87,6 +146,55 @@ main.index{
 	background-color: #EFD3D5;
 	box-sizing:border-box;
 }
+
+main section.index{
+	margin-top: 10rem;
+	display: grid;
+	grid-template-areas: 
+	'ar1 ar2';
+	grid-template-columns: repeat(2, 1fr);
+	grid-template-rows: repeat(2, 1fr);
+	grid-gap: 5rem;
+}
+
+article.index#art1{
+	background-color: rgba(211, 43, 55, 1);
+	width: 1fr;
+	height: 45rem;
+	margin-left: 5rem;
+	border: 0.8rem solid #5E1318;
+	border-radius:  3rem 1rem 1rem 3rem ;
+	box-shadow: 0.7rem 0.6rem  #360B0E;
+	font-family: "Titan One", sans-serif;
+	color: white;
+	  	padding: 0rem 3rem  0 1rem;
+
+}
+
+article.index#art1 h2{
+	font-size: 2rem;
+}
+
+article.index#art2{
+	background-color: rgba(211, 43, 55, 1);
+	width: 1fr;
+	height: 45rem;
+	margin-right: 5rem;
+	border: 0.8rem solid #5E1318;
+	border-radius: 1rem 3rem 3rem 1rem;
+	box-shadow: -0.7rem 0.6rem  #360B0E;
+  	font-family: "Titan One", sans-serif;
+  	color: white;
+  	padding: 0rem 3rem  0 1rem;
+
+
+}
+
+article.index#art2 h2{
+	font-size: 2rem;	
+}
+
+
 
 footer.index{
 	grid-area: ft;
